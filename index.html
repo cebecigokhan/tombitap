@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TombiTap · Support</title>
+<meta name="description" content="TombiTap: a shared pet care log for the whole household. Support and contact.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 22px; color: #173B35; background: #F6F1E8; }
+  @media (prefers-color-scheme: dark) { body { color: #E9F4EE; background: #0F1A17; } a { color: #C5F1D7; } }
+  h1 { font-size: 38px; letter-spacing: -0.02em; margin: 0 0 4px; }
+  h2 { font-size: 22px; margin-top: 36px; }
+  .muted { opacity: .7; }
+  nav a { margin-right: 16px; }
+  .lang button { font: inherit; border: 1px solid rgba(127,127,127,.4); background: none; color: inherit; border-radius: 999px; padding: 4px 14px; margin-right: 6px; cursor: pointer; }
+  .lang button.on { background: #173B35; color: #F6F1E8; }
+  [data-lang] { display: none; } [data-lang].show { display: block; }
+  dt { font-weight: 600; margin-top: 14px; }
+  dd { margin: 4px 0 0; }
+  footer { margin-top: 56px; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>TombiTap</h1>
+<p class="muted">Who fed the cat? A shared pet care log for the whole household.</p>
+<nav><a href="#support">Support</a><a href="privacy.html">Privacy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></nav>
+<p class="lang"><button data-set="en">English</button><button data-set="tr">Türkçe</button></p>
+
+<section data-lang="en" id="support">
+<h2>Support</h2>
+<p>Write to us and we will answer within two business days: <a href="mailto:gokhan.cebeci@mgdigitalagency.com.tr">gokhan.cebeci@mgdigitalagency.com.tr</a></p>
+<p>Please include your iPhone model, iOS version and what you were doing.</p>
+<h2>Frequently asked</h2>
+<dl>
+<dt>How do I invite my family or pet sitter?</dt><dd>Settings (gear) › Household, members &amp; access › Send invitation. They open the link on their iPhone and join. They never pay.</dd>
+<dt>An entry from my partner has not appeared yet.</dt><dd>Pull down on the main screen to refresh. Both iPhones need iCloud turned on and a network connection. iOS can delay updates.</dd>
+<dt>The widget shows an old time.</dt><dd>iOS decides when widgets refresh. Opening TombiTap updates them right away. The widget always shows when it last checked.</dd>
+<dt>How do I restore TombiTap Family on a new iPhone?</dt><dd>Settings › Restore purchases, with the same Apple Account.</dd>
+<dt>How do I cancel?</dt><dd>iPhone Settings › your name › Subscriptions › TombiTap Family. Your log and pets stay; extra tasks lock at the end of the period.</dd>
+<dt>Can I remove someone from the household?</dt><dd>Yes. Settings › Household, members &amp; access, choose the person and remove access.</dd>
+</dl>
+</section>
+
+<section data-lang="tr" id="destek">
+<h2>Destek</h2>
+<p>Bize yazın, iki iş günü içinde yanıt veririz: <a href="mailto:gokhan.cebeci@mgdigitalagency.com.tr">gokhan.cebeci@mgdigitalagency.com.tr</a></p>
+<p>Lütfen iPhone modelinizi, iOS sürümünüzü ve ne yaptığınızı yazın.</p>
+<h2>Sık sorulanlar</h2>
+<dl>
+<dt>Ailemi veya bakıcıyı nasıl davet ederim?</dt><dd>Ayarlar (dişli) › Ev, üyeler ve erişim › Davet gönder. Bağlantıyı kendi iPhone’unda açıp katılır. Davet edilen kişi hiçbir ücret ödemez.</dd>
+<dt>Eşimin kaydı henüz görünmedi.</dt><dd>Ana ekranı aşağı çekip yenileyin. İki iPhone’da da iCloud açık ve internet bağlantısı olmalı. iOS güncellemeleri geciktirebilir.</dd>
+<dt>Widget eski saati gösteriyor.</dt><dd>Widget’ların ne zaman yenileneceğine iOS karar verir. TombiTap’i açmak onları hemen günceller. Widget her zaman en son ne zaman kontrol ettiğini gösterir.</dd>
+<dt>TombiTap Family’yi yeni iPhone’a nasıl geri yüklerim?</dt><dd>Ayarlar › Satın alımları geri yükle, aynı Apple Hesabıyla.</dd>
+<dt>Nasıl iptal ederim?</dt><dd>iPhone Ayarlar › adınız › Abonelikler › TombiTap Family. Kayıtlarınız ve dostlarınız kalır; ek görevler dönem sonunda kilitlenir.</dd>
+<dt>Birini evden çıkarabilir miyim?</dt><dd>Evet. Ayarlar › Ev, üyeler ve erişim, kişiyi seçip erişimini kaldırın.</dd>
+</dl>
+</section>
+
+<footer class="muted">© 2026 Gökhan Serdar Cebeci · TombiTap · <a href="privacy.html">Privacy Policy</a></footer>
+<script>
+function setLang(l){document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('show',e.dataset.lang===l));document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.set===l));}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.set));
+var q=new URLSearchParams(location.search).get('lang');setLang(q==='tr'||(!q&&(navigator.language||'').toLowerCase().startsWith('tr'))?'tr':'en');
+</script>
+</body>
+</html>
